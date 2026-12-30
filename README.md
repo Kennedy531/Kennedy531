@@ -4,6 +4,7 @@ I build things with AI agents. I'm a final-year Computer Science student in Maas
 
 ### Worth a look
 
+- **[pixtone](https://kennedy531.github.io/pixtone-app/)**: sends a picture from one phone to another as sound, with no Wi-Fi, data or Bluetooth. Open it on two phones and try it.
 - **[iStatus](https://github.com/Kennedy531/istatus)**: a native Mac menu bar monitor in Swift. It reads every sensor the machine exposes and only takes over the fans when you ask it to.
 - **[sqlbench](https://github.com/Kennedy531/sqlbench)**: a text-to-SQL agent and the benchmark that shows where it goes wrong.
 
